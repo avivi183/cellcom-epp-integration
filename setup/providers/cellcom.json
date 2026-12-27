@@ -3,7 +3,7 @@
     "enabled": true,
     "providerName": "Cellcom",
     "languages": ["dotnet"],
-    "supportedEndpointRegions": ["global"],
+    "supportedEndpointRegions": ["global", "eu"],
     "authentication": {
       "mode": "apiKey",
       "identityKeyVaultSecretName": "cellcom-username",
@@ -11,6 +11,12 @@
     },
     "routes": {
       "global": {
+        "smsEndpoint": "https://cellsms.cellcom.co.il/SmsGate2.asmx/SendSmsEx",
+        "voiceEndpoint": "https://sms.cellcom.co.il/smsgate/SmsTtsCall.asmx/MakeSmsTtsCall",
+        "timeoutMilliseconds": 2000,
+        "retryIntervalSeconds": 30
+      },
+      "eu": {
         "smsEndpoint": "https://cellsms.cellcom.co.il/SmsGate2.asmx/SendSmsEx",
         "voiceEndpoint": "https://sms.cellcom.co.il/smsgate/SmsTtsCall.asmx/MakeSmsTtsCall",
         "timeoutMilliseconds": 2000,
