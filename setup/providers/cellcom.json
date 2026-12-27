@@ -1,0 +1,35 @@
+{
+  "deployment": {
+    "enabled": true,
+    "providerName": "Cellcom",
+    "languages": ["dotnet"],
+    "supportedEndpointRegions": ["global"],
+    "authentication": {
+      "mode": "apiKey",
+      "identityKeyVaultSecretName": "cellcom-username",
+      "keyVaultSecretName": "cellcom-password"
+    },
+    "routes": {
+      "global": {
+        "smsEndpoint": "https://cellsms.cellcom.co.il/SmsGate2.asmx/SendSmsEx",
+        "voiceEndpoint": "https://sms.cellcom.co.il/smsgate/SmsTtsCall.asmx/MakeSmsTtsCall",
+        "timeoutMilliseconds": 2000,
+        "retryIntervalSeconds": 30
+      }
+    },
+    "environmentVariables": {
+      "CELLCOM_SMS_SOURCE": {
+        "displayName": "Cellcom SMS sender name (alphanumeric, max 11 chars)",
+        "source": "input",
+        "required": true,
+        "validation": { "type": "pattern", "pattern": "^[A-Za-z0-9]{1,11}$" }
+      },
+      "CELLCOM_VOICE_SOURCE": {
+        "displayName": "Cellcom voice caller-ID number (digits only)",
+        "source": "input",
+        "required": true,
+        "validation": { "type": "pattern", "pattern": "^[0-9]{7,15}$" }
+      }
+    }
+  }
+}

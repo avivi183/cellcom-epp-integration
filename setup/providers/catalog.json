@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "providers": [
+    {
+      "id": "telesign",
+      "displayName": "Telesign",
+      "file": "telesign.json"
+    },
+    {
+      "id": "soprano",
+      "displayName": "Soprano",
+      "file": "soprano.json"
+    },
+    {
+      "id": "infobip",
+      "displayName": "Infobip",
+      "file": "infobip.json"
+    },
+    {
+      "id": "cellcom",
+      "displayName": "Cellcom",
+      "file": "cellcom.json"
+    }
+  ]
+}

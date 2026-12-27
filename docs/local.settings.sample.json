@@ -1,0 +1,20 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "node",
+
+    "EPP_DECRYPTION_KEY_PEM": "<base64 of your local test private PEM>",
+
+    "EPP_PROVIDER_NAME": "<provider-id>",
+    "EPP_PROVIDER_SMS_ENDPOINT": "https://<sms-provider-host>/<complete-send-path>",
+    "EPP_PROVIDER_VOICE_ENDPOINT": "https://<voice-provider-host>/<complete-send-path>",
+    "EPP_PROVIDER_AUTH_MODE": "oauth",
+    "EPP_PROVIDER_TENANT_ID": "<provider-token-tenant-id>",
+    "EPP_PROVIDER_SCOPE": "<provider-api-scope-ending-in-/.default>",
+    "EPP_PROVIDER_TIMEOUT_MS": "1500",
+
+    "EPP_OUTBOUND_CLIENT_ID": "<customer-application-client-id>",
+    "EPP_OUTBOUND_MI_CLIENT_ID": "<outbound-managed-identity-client-id>"
+  }
+}
